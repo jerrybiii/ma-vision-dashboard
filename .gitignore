@@ -1,0 +1,9 @@
+venv/
+.venv/
+logs/
+bin/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+pip_install.log

@@ -1,0 +1,3 @@
+year,geo,n_plan_rows,weight_total,pct_any_supp_vision,pct_routine_exam,pct_supp_eyewear,pct_zero_copay_routine_exam_of_exam_covered,allowance_annualized_mean,allowance_annualized_median,allowance_annualized_min,allowance_annualized_max,weight_with_allowance,weighting,enrollment
+2027,US incl. territories,5560,5560.0,97.97,97.45,94.77,97.47,216.95,200.0,47.5,1000.0,5039.0,plan count (distinct plan-segments),
+2027,US incl. territories,82123,,98.39,97.6,91.28,97.15,197.5,150.0,47.5,1000.0,23512381.0,enrollment APPROX CPSC 2026_11,27003183.0

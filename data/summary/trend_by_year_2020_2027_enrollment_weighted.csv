@@ -1,0 +1,9 @@
+year,weighting,enrollment_month,enrollment_basis,plans_headline,plans_with_enrollment,pct_plans_matched,enrollment_headline,pct_any_supp_vision,pct_routine_exam,pct_supp_eyewear,pct_eyewear_with_dollar_allowance,pct_zero_copay_routine_exam_of_exam_covered,pct_vision_in_combined_allowance,allowance_raw_mean,allowance_raw_median,allowance_annualized_mean,allowance_annualized_median,pct_allowance_every_2yrs_of_allowance_plans
+2020,enrollment,2020-11,"actual CPSC 2020_11 (county sum, * -> 0)",4396,4204,99.9,20415899,98.17,97.06,89.89,82.78,86.56,,199.49,200.0,169.8,125.0,34.51
+2021,enrollment,2021-11,"actual CPSC 2021_11 (county sum, * -> 0)",4952,4750,100.0,22624852,98.63,97.56,93.3,86.47,88.65,0.49,207.43,200.0,179.64,150.0,31.86
+2022,enrollment,2022-11,"actual CPSC 2022_11 (county sum, * -> 0)",5423,5191,99.7,24678839,98.82,97.9,95.62,89.78,92.39,0.98,222.68,200.0,206.65,200.0,19.05
+2023,enrollment,2023-11,"actual CPSC 2023_11 (county sum, * -> 0)",5760,5522,100.0,26685608,99.18,98.25,97.68,93.27,95.23,16.24,263.52,200.0,256.72,200.0,7.77
+2024,enrollment,2024-11,"actual CPSC 2024_11 (county sum, * -> 0)",5817,5633,100.0,28248092,99.32,98.53,95.24,90.66,95.8,14.19,280.56,250.0,276.94,250.0,3.29
+2025,enrollment,2025-11,"actual CPSC 2025_11 (county sum, * -> 0)",5717,5540,99.6,29435147,98.87,98.06,94.72,91.24,96.93,8.49,272.04,250.0,241.95,200.0,23.0
+2026,enrollment,2026-11,"actual CPSC 2026_11 (county sum, * -> 0)",5598,5480,99.7,30153825,98.9,98.2,94.71,91.81,97.04,7.3,250.57,250.0,229.89,200.0,21.26
+2027,enrollment,2026-11,APPROXIMATION: CPSC 2026_11 via 2027 plan crosswalk (step 1),5560,4660,84.8,27810062,98.41,97.64,91.24,87.13,97.15,4.42,220.63,200.0,195.78,150.0,21.39

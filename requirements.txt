@@ -1,0 +1,6 @@
+# Runtime dependencies for Streamlit Community Cloud (Python 3.11 / 3.12 compatible).
+streamlit>=1.40,<2
+plotly>=5.20,<8
+pandas>=2.2,<4
+pyarrow>=15
+numpy>=1.26

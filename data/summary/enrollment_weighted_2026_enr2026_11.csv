@@ -1,0 +1,19 @@
+year,enrollment_basis,universe,dim,value,plans_b17_answered,plans_with_enrollment,enrollment_in_universe,pct_enr_any_supp_vision,pct_enr_routine_exam,pct_enr_supp_eyewear,pct_enr_eyewear_with_dollar_allowance,pct_enr_routine_exam_zero_copay_of_exam_covered,pct_enr_zero_copay_routine_exam_of_all,pct_enr_vision_in_combined_allowance,enr_with_annualized_allowance,allowance_annualized_wtd_mean,allowance_annualized_wtd_median,allowance_annualized_wtd_p25,allowance_annualized_wtd_p75,pct_enr_allowance_every_2yrs_of_allowance_plans,allowance_annualized_unwtd_median_same_plans
+2026,actual cpsc 2026_11,non-EGHP (headline),ALL,ALL,5598,5480,30153825,98.9,98.2,94.71,91.81,97.04,95.29,7.3,27656030,229.89,200.0,150.0,300.0,21.28,200.0
+2026,actual cpsc 2026_11,all plans incl. EGHP (sensitivity),ALL,ALL,7002,5783,35833338,83.22,82.64,79.7,77.26,97.04,80.19,6.15,27657220,229.89,200.0,150.0,300.0,21.28,200.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_category,Cost,42,41,192601,96.82,96.82,85.24,85.24,100.0,96.82,0.0,164167,130.3,125.0,100.0,150.0,0.0,150.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_category,MA non-SNP,3753,3725,21537023,99.71,99.71,94.13,91.46,95.97,95.69,6.61,19697138,199.31,150.0,125.0,250.0,24.91,200.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_category,MSA,0,0,0,,,,,,,,0,,,,,,
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_category,PACE,0,0,0,,,,,,,,0,,,,,,
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_category,SNP,1803,1714,8424201,96.85,94.38,96.43,92.85,99.86,94.25,9.25,7794725,309.26,300.0,200.0,350.0,12.58,300.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,1876 Cost,42,41,192601,96.82,96.82,85.24,85.24,100.0,96.82,0.0,164167,130.3,125.0,100.0,150.0,0.0,150.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,HMO,2479,2391,11784938,97.94,96.24,89.99,85.95,94.63,91.07,11.43,10107965,308.44,300.0,200.0,350.0,4.06,265.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,HMOPOS,1141,1128,8160319,99.71,99.59,98.14,97.57,98.61,98.21,6.22,7961314,186.68,150.0,100.0,200.0,47.23,150.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,Local PPO,1869,1853,9856049,99.39,99.39,98.12,94.53,98.42,97.82,3.52,9311750,183.86,150.0,100.0,250.0,18.21,200.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,MSA,0,0,0,,,,,,,,0,,,,,,
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,National PACE,0,0,0,,,,,,,,0,,,,,,
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,PFFS,22,22,31669,100.0,100.0,100.0,100.0,100.0,100.0,0.0,31669,222.26,250.0,100.0,300.0,0.0,125.0
+2026,actual cpsc 2026_11,non-EGHP (headline),plan_type,Regional PPO,45,45,128249,100.0,100.0,61.73,61.73,100.0,100.0,0.0,79164,168.33,150.0,100.0,200.0,24.63,150.0
+2026,actual cpsc 2026_11,non-EGHP (headline),snp_type,C-SNP,562,542,1861623,100.0,100.0,99.27,97.66,99.8,99.8,5.82,1818113,216.01,200.0,100.0,300.0,43.1,300.0
+2026,actual cpsc 2026_11,non-EGHP (headline),snp_type,D-SNP,1085,1049,6435356,95.98,92.73,95.63,91.43,99.9,92.64,10.34,5857530,338.87,300.0,200.0,400.0,3.25,300.0
+2026,actual cpsc 2026_11,non-EGHP (headline),snp_type,I-SNP,156,123,127222,95.17,95.17,95.17,94.36,99.07,94.28,4.09,119082,276.83,300.0,250.0,300.0,5.26,300.0
