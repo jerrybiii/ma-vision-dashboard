@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "enrollment_month": "2026_12",
+  "plan_year_enrollment_months": {
+    "2026": "2026_11",
+    "2027": "2026_12"
+  },
+  "enrollment_month_label": "December 2026",
+  "enrollment_month_selection": "newest complete",
+  "weights_2027_approximated": true,
+  "weights_2027_basis": "APPROXIMATION: CPSC 2026_12 via 2027 plan crosswalk (step 1)",
+  "synced_at": "2026-12-17T05:16:51-06:00",
+  "snapshot_date": "2026-12-17T05:16:51-06:00",
+  "source_dir": "/workspace/ma-vision",
+  "source_newest_mtime": "2026-12-17T05:09:14-06:00",
+  "plan_years": [
+    {
+      "year": 2020,
+      "pbp_release": "CMS PBP Benefits 2020 (Q4 update)",
+      "enrollment_month": "2020-11",
+      "enrollment_basis": "actual CPSC 2020_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2021,
+      "pbp_release": "CMS PBP Benefits 2021 (updated Aug 2021)",
+      "enrollment_month": "2021-11",
+      "enrollment_basis": "actual CPSC 2021_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2022,
+      "pbp_release": "CMS PBP Benefits 2022 (updated Jul 2022)",
+      "enrollment_month": "2022-11",
+      "enrollment_basis": "actual CPSC 2022_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2023,
+      "pbp_release": "CMS PBP Benefits 2023 (Q4 update)",
+      "enrollment_month": "2023-11",
+      "enrollment_basis": "actual CPSC 2023_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2024,
+      "pbp_release": "CMS PBP Benefits 2024 (Q4 update)",
+      "enrollment_month": "2024-11",
+      "enrollment_basis": "actual CPSC 2024_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2025,
+      "pbp_release": "CMS PBP Benefits 2025 (initial release)",
+      "enrollment_month": "2025-11",
+      "enrollment_basis": "actual CPSC 2025_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2026,
+      "pbp_release": "CMS PBP Benefits 2026 (initial release)",
+      "enrollment_month": "2026-11",
+      "enrollment_basis": "actual CPSC 2026_11 (county sum, * -> 0)"
+    },
+    {
+      "year": 2027,
+      "pbp_release": "CMS PBP Benefits 2027 (Oct 2026 release); refreshed download raw/refresh_dec2026/pbp-benefits-2027.zip",
+      "enrollment_month": "2026-12",
+      "enrollment_basis": "APPROXIMATION: CPSC 2026_12 via 2027 plan crosswalk (step 1)"
+    }
+  ],
+  "files": [
+    {
+      "key": "county_2026",
+      "path": "geo/rollup_county_2026_enr2026_11.csv",
+      "source_path": "/workspace/ma-vision/geo/rollup_county_2026_enr2026_11.csv",
+      "bytes": 289534,
+      "source_mtime": "2026-12-13T08:17:37-06:00",
+      "sha256": "1a333bd5b0caf4f460cae201a2a420b60ad6468318dbfff2b948a1c086216b87"
+    },
+    {
+      "key": "county_2027",
+      "path": "geo/rollup_county_2027_enr2026_12_approx.csv",
+      "source_path": "/workspace/ma-vision/geo/rollup_county_2027_enr2026_12_approx.csv",
+      "bytes": 287341,
+      "source_mtime": "2026-12-17T05:08:38-06:00",
+      "sha256": "a329ccf9b2ebc83f4a0c0e24b28df83bebf95210207372a7ce6e2b93d9a505f7"
+    },
+    {
+      "key": "county_master",
+      "path": "geo/county_master_ssa_fips.csv",
+      "source_path": "/workspace/ma-vision/geo/county_master_ssa_fips.csv",
+      "bytes": 94854,
+      "source_mtime": "2026-12-17T05:08:17-06:00",
+      "sha256": "05a192f8d9e2a807d1287fead26e0f1f563408dd01898224ac7f1ed60ede2859"
+    },
+    {
+      "key": "ew_2026",
+      "path": "summary/enrollment_weighted_2026_enr2026_11.csv",
+      "source_path": "/workspace/ma-vision/summary/enrollment_weighted_2026_enr2026_11.csv",
+      "bytes": 3202,
+      "source_mtime": "2026-12-13T08:17:37-06:00",
+      "sha256": "2f4c77effdb7d88f4deb38379e874f7695c3a747b2849b9f72490f12eb43c541"
+    },
+    {
+      "key": "ew_2027",
+      "path": "summary/enrollment_weighted_2027_enr2026_12_approx.csv",
+      "source_path": "/workspace/ma-vision/summary/enrollment_weighted_2027_enr2026_12_approx.csv",
+      "bytes": 3577,
+      "source_mtime": "2026-12-17T05:07:57-06:00",
+      "sha256": "321d4c1283c6bed86ae505c8d913562133a8cd3ff0e5312a7e8e935e520925e7"
+    },
+    {
+      "key": "national_2026",
+      "path": "geo/rollup_national_2026_enr2026_11.csv",
+      "source_path": "/workspace/ma-vision/geo/rollup_national_2026_enr2026_11.csv",
+      "bytes": 542,
+      "source_mtime": "2026-12-13T08:17:38-06:00",
+      "sha256": "3dfabe451be459cd5949f02686fc3d21f2f29bad4986e816c20c3c675bd8f5ea"
+    },
+    {
+      "key": "national_2027",
+      "path": "geo/rollup_national_2027_enr2026_12_approx.csv",
+      "source_path": "/workspace/ma-vision/geo/rollup_national_2027_enr2026_12_approx.csv",
+      "bytes": 544,
+      "source_mtime": "2026-12-17T05:08:38-06:00",
+      "sha256": "ef371541a8982a8bb3a4ddf50aeee1464379314c0de97822e9a5db186dbe5322"
+    },
+    {
+      "key": "org_2026",
+      "path": "summary/enrollment_weighted_2026_enr2026_11_by_parent_org.csv",
+      "source_path": "/workspace/ma-vision/summary/enrollment_weighted_2026_enr2026_11_by_parent_org.csv",
+      "bytes": 43673,
+      "source_mtime": "2026-12-13T08:17:37-06:00",
+      "sha256": "2ecc93b4e31693335a57a18e38a311059c9454d91aa3a94b17471dd25112f2bc"
+    },
+    {
+      "key": "org_2027",
+      "path": "summary/enrollment_weighted_2027_enr2026_12_approx_by_parent_org.csv",
+      "source_path": "/workspace/ma-vision/summary/enrollment_weighted_2027_enr2026_12_approx_by_parent_org.csv",
+      "bytes": 49131,
+      "source_mtime": "2026-12-17T05:07:57-06:00",
+      "sha256": "51043ad085293ff3e3493fd597579c930553e3d83dd26bc99f31cb156410afee"
+    },
+    {
+      "key": "plan_2026",
+      "path": "summary/plan_level_enrollment_2026_enr2026_11.csv",
+      "source_path": "/workspace/ma-vision/summary/plan_level_enrollment_2026_enr2026_11.csv",
+      "bytes": 2632989,
+      "source_mtime": "2026-12-13T08:17:37-06:00",
+      "sha256": "2d1f9a1a63453d8bfb515e09222c215bdd27eb680e4fcab53adee490e204be3b"
+    },
+    {
+      "key": "plan_2027",
+      "path": "summary/plan_level_enrollment_2027_enr2026_12_approx.csv",
+      "source_path": "/workspace/ma-vision/summary/plan_level_enrollment_2027_enr2026_12_approx.csv",
+      "bytes": 3123351,
+      "source_mtime": "2026-12-17T05:07:55-06:00",
+      "sha256": "fa18eef74015c33d818a68fe3eb4d859c6cc7c2d04cf408e515646d4e00b13e9"
+    },
+    {
+      "key": "plan_county_2026",
+      "path": "geo/vision_plan_county_2026.parquet",
+      "source_path": "/workspace/ma-vision/geo/vision_plan_county_2026.parquet",
+      "bytes": 988506,
+      "source_mtime": "2026-12-13T08:17:39-06:00",
+      "sha256": "5b4877bdb1ee857b6dc9f00798227048e28f72630daad4af1ff1bf4c4d82b3d9"
+    },
+    {
+      "key": "plan_county_2027",
+      "path": "geo/vision_plan_county_2027_enr2026_12.parquet",
+      "source_path": "/workspace/ma-vision/geo/vision_plan_county_2027_enr2026_12.parquet",
+      "bytes": 932003,
+      "source_mtime": "2026-12-17T05:08:36-06:00",
+      "sha256": "085b01b13070be424d7016196404a4cc230c6dfe09f5f51bd0d075cac373daf9"
+    },
+    {
+      "key": "state_2026",
+      "path": "geo/rollup_state_2026_enr2026_11.csv",
+      "source_path": "/workspace/ma-vision/geo/rollup_state_2026_enr2026_11.csv",
+      "bytes": 4566,
+      "source_mtime": "2026-12-13T08:17:40-06:00",
+      "sha256": "de8f8346bce385f398d57790c4aacc127a32731f505451a9e37013650020e9ab"
+    },
+    {
+      "key": "state_2027",
+      "path": "geo/rollup_state_2027_enr2026_12_approx.csv",
+      "source_path": "/workspace/ma-vision/geo/rollup_state_2027_enr2026_12_approx.csv",
+      "bytes": 4565,
+      "source_mtime": "2026-12-17T05:08:38-06:00",
+      "sha256": "78338c000a0a9fb0d4dec598d3cf5327b6a9b4bf075ee98bcc824982249a736e"
+    },
+    {
+      "key": "trend",
+      "path": "summary/trend_by_year_2020_2027_enrollment_weighted_enr2026_12_approx.csv",
+      "source_path": "/workspace/ma-vision/summary/trend_by_year_2020_2027_enrollment_weighted_enr2026_12_approx.csv",
+      "bytes": 1700,
+      "source_mtime": "2026-12-17T05:09:14-06:00",
+      "sha256": "feed9371071774ddba6b891fc84fa4f4a27ea469eb37ec04e1fb36d6cf94f6bc"
+    }
+  ]
+}

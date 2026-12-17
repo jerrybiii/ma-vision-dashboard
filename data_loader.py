@@ -12,14 +12,16 @@ import streamlit as st
 import config as C
 
 D = C.DATA_DIR
-_STATE_FILES = {2026: "geo/rollup_state_2026_enr2026_11.csv", 2027: "geo/rollup_state_2027_enr2026_11_approx.csv"}
-_COUNTY_FILES = {2026: "geo/rollup_county_2026_enr2026_11.csv", 2027: "geo/rollup_county_2027_enr2026_11_approx.csv"}
-_NATIONAL_FILES = {2026: "geo/rollup_national_2026_enr2026_11.csv", 2027: "geo/rollup_national_2027_enr2026_11_approx.csv"}
-_PLAN_ENR_FILES = {2026: "summary/plan_level_enrollment_2026_enr2026_11.csv", 2027: "summary/plan_level_enrollment_2027_enr2026_11_approx.csv"}
-_PLAN_COUNTY_FILES = {2026: "geo/vision_plan_county_2026.parquet", 2027: "geo/vision_plan_county_2027.parquet"}
-_ORG_SUMMARY_FILES = {2026: "summary/enrollment_weighted_2026_enr2026_11_by_parent_org.csv", 2027: "summary/enrollment_weighted_2027_enr2026_11_approx_by_parent_org.csv"}
-_EW_FILES = {2026: "summary/enrollment_weighted_2026_enr2026_11.csv", 2027: "summary/enrollment_weighted_2027_enr2026_11_approx.csv"}
-TREND_FILE = "summary/trend_by_year_2020_2027_enrollment_weighted.csv"
+# File names are resolved centrally in config.py for the active enrollment month (ENROLLMENT_MONTH),
+# e.g. geo/rollup_state_2026_enr2026_11.csv -> ..._enr2026_12.csv after a refresh.
+_STATE_FILES = {2026: C.data_file("state_2026"), 2027: C.data_file("state_2027")}
+_COUNTY_FILES = {2026: C.data_file("county_2026"), 2027: C.data_file("county_2027")}
+_NATIONAL_FILES = {2026: C.data_file("national_2026"), 2027: C.data_file("national_2027")}
+_PLAN_ENR_FILES = {2026: C.data_file("plan_2026"), 2027: C.data_file("plan_2027")}
+_PLAN_COUNTY_FILES = {2026: C.data_file("plan_county_2026"), 2027: C.data_file("plan_county_2027")}
+_ORG_SUMMARY_FILES = {2026: C.data_file("org_2026"), 2027: C.data_file("org_2027")}
+_EW_FILES = {2026: C.data_file("ew_2026"), 2027: C.data_file("ew_2027")}
+TREND_FILE = C.data_file("trend")
 
 UNASSIGNED = "(Unassigned — new CY2027 contract)"
 
@@ -27,7 +29,8 @@ UNASSIGNED = "(Unassigned — new CY2027 contract)"
 def _p(rel: str):
     p = D / rel
     if not p.exists():
-        raise FileNotFoundError(f"Missing data file: {p} (set MA_VISION_DATA_DIR)")
+        raise FileNotFoundError(f"Missing data file: {p} for enrollment month {C.ENROLLMENT_MONTH} "
+                                f"(set MA_VISION_DATA_DIR / MA_VISION_ENROLLMENT_MONTH, or run scripts/sync_data.sh)")
     return p
 
 
@@ -102,7 +105,7 @@ _PLAN_COLS = [
 def load_plan_level(year: int) -> pd.DataFrame:
     """Headline universe (non-EGHP, B17 answered, enrollment weight > 0) with plan-level enrollment.
 
-    Enrollment = Analyst's ``enr_weight`` (CY2026 actual Nov-2026 CPSC; CY2027 = crosswalk approximation).
+    Enrollment = Analyst's ``enr_weight`` (CY2026 actual CPSC for the resolved enrollment month; CY2027 = crosswalk approximation).
     """
     df = pd.read_csv(_p(_PLAN_ENR_FILES[year]), usecols=_PLAN_COLS, dtype={"plan_id": str, "segment_id": str, "contract_id": str})
     for c in ["eghp", "b17_answered", "any_supp_vision", "exam_routine_covered", "eyewear_supp_yn", "vision_in_combined_allowance",

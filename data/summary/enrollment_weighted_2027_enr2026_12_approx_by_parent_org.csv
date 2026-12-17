@@ -1,0 +1,300 @@
+year,enrollment_basis,universe,dim,value,plans_b17_answered,plans_with_enrollment,enrollment_in_universe,pct_enr_any_supp_vision,pct_enr_routine_exam,pct_enr_supp_eyewear,pct_enr_eyewear_with_dollar_allowance,pct_enr_routine_exam_zero_copay_of_exam_covered,pct_enr_zero_copay_routine_exam_of_all,pct_enr_vision_in_combined_allowance,enr_with_annualized_allowance,allowance_annualized_wtd_mean,allowance_annualized_wtd_median,allowance_annualized_wtd_p25,allowance_annualized_wtd_p75,pct_enr_allowance_every_2yrs_of_allowance_plans,allowance_annualized_unwtd_median_same_plans
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"UnitedHealth Group, Inc.",849,780,7253374,98.51,98.51,92.45,92.45,100.0,98.51,0.0,6705771,155.88,125.0,100.0,200.0,66.59,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Humana Inc.,858,803,6004211,99.98,99.98,99.98,99.98,100.0,99.98,0.0,5974451,201.05,200.0,100.0,275.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,CVS Health Corporation,653,531,2602630,99.73,99.32,99.32,99.32,100.0,99.32,0.0,2584827,168.84,125.0,100.0,200.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Kaiser Foundation Health Plan, Inc.",117,115,1460554,99.89,99.89,36.12,36.12,86.32,86.23,0.0,527505,266.78,250.0,125.0,350.0,22.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Elevance Health, Inc.",300,277,1449230,98.64,92.56,95.55,95.55,100.0,92.56,4.42,1384679,309.03,300.0,200.0,400.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Centene Corporation,210,201,745664,86.22,86.22,73.15,73.15,100.0,86.22,24.22,545450,202.72,200.0,100.0,300.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Health Care Service Corporation,200,185,669634,99.76,99.76,99.22,99.22,100.0,99.76,0.0,664384,171.95,150.0,100.0,200.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Devoted Health, Inc.",659,418,534409,100.0,100.0,100.0,100.0,100.0,100.0,0.0,534409,289.6,300.0,200.0,350.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SCAN Group,83,51,458946,98.72,98.72,98.72,98.53,100.0,98.72,0.19,452200,154.2,100.0,100.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Healthfirst, Inc.",8,8,377600,99.83,99.83,99.83,99.83,100.0,99.83,3.82,376950,270.08,300.0,250.0,300.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"MHH Healthcare, L.P.",28,27,346924,99.83,99.83,99.83,19.41,100.0,99.83,85.07,67330,731.55,950.0,200.0,1000.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Highmark Health,108,101,303329,100.0,100.0,100.0,4.27,94.08,94.08,0.0,12944,119.88,100.0,100.0,100.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Alignment Healthcare USA, LLC",72,60,300190,100.0,100.0,100.0,91.01,100.0,100.0,21.66,273202,198.44,200.0,100.0,300.0,51.04,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Corewell Health,40,35,230500,99.52,99.52,99.52,99.52,100.0,99.52,0.0,229386,103.18,100.0,100.0,100.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Medica Holding Company,46,39,229852,99.67,92.35,71.43,64.11,100.0,92.35,0.0,147351,122.86,100.0,100.0,150.0,0.0,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Lifetime Healthcare, Inc.",27,15,224810,100.0,100.0,1.65,1.65,34.97,34.97,0.0,3711,209.61,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,BlueCross BlueShield of Tennessee,23,20,212247,100.0,100.0,100.0,100.0,100.0,100.0,0.0,212247,185.99,150.0,150.0,150.0,85.16,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,UPMC Health System,33,28,210927,100.0,100.0,100.0,100.0,100.0,100.0,42.62,210927,252.0,200.0,175.0,250.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Guidewell Mutual Holding Corporation,60,51,202265,100.0,100.0,100.0,100.0,90.86,90.86,0.0,202265,289.28,225.0,200.0,400.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,CuraCor Solutions Corp.,14,14,178927,95.53,95.53,95.53,95.53,100.0,95.53,0.0,170933,173.68,100.0,100.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Blue Cross Blue Shield of Michigan Mutual Ins. Co.,43,43,160788,100.0,100.0,76.72,72.64,96.76,96.76,4.08,116795,122.15,100.0,100.0,150.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Clover Health Holdings, Inc.",16,16,159811,100.0,100.0,100.0,100.0,100.0,100.0,0.0,159811,258.19,300.0,200.0,300.0,0.0,225.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Independence Health Group, Inc.",29,24,134940,90.03,90.03,90.03,90.03,100.0,90.03,0.0,121483,278.93,250.0,250.0,250.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Network Health, Inc.",9,9,131571,100.0,100.0,51.55,4.08,4.08,4.08,47.47,5374,400.0,400.0,400.0,400.0,0.0,400.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Molina Healthcare, Inc.",38,36,130126,80.29,72.29,80.29,80.29,100.0,72.29,0.0,104476,255.14,250.0,250.0,300.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Risant Health, Inc.",19,16,114265,75.22,75.22,75.22,75.22,32.41,24.38,0.0,85950,185.23,200.0,100.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Point32Health, Inc.",31,30,114238,80.09,80.09,65.56,65.56,0.0,0.0,0.0,74892,150.0,150.0,150.0,150.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Henry Ford Health System,14,14,108026,100.0,100.0,100.0,100.0,100.0,100.0,53.86,108026,159.26,150.0,150.0,150.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,BlueCross BlueShield of Alabama,3,3,106652,100.0,100.0,100.0,100.0,100.0,100.0,0.0,106652,100.0,100.0,100.0,100.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,CareSource,6,5,90338,70.52,49.21,70.52,21.32,100.0,49.21,49.21,19256,300.0,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Aware Integrated, Inc.",14,8,84086,93.17,73.86,93.17,73.86,65.97,48.72,0.0,62105,173.92,150.0,125.0,250.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Blue Cross and Blue Shield of Massachusetts, Inc.",7,7,83677,100.0,100.0,100.0,100.0,100.0,100.0,0.0,83677,100.0,100.0,100.0,100.0,100.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,MEDICAL MUTUAL OF OHIO,16,16,81477,100.0,100.0,100.0,100.0,100.0,100.0,0.0,81477,132.17,130.0,130.0,130.0,0.0,130.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Visiting Nurse Service of New York,3,3,75553,100.0,100.0,100.0,100.0,100.0,100.0,91.95,75553,299.41,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,California Physicians' Service,20,15,75075,100.0,100.0,100.0,0.0,97.72,97.72,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Trinity Health Corporation,19,18,74479,100.0,100.0,100.0,100.0,100.0,100.0,0.0,74479,205.34,250.0,125.0,250.0,0.0,225.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Blue Cross & Blue Shield of Rhode Island,6,6,71551,100.0,100.0,100.0,100.0,100.0,100.0,0.0,71551,217.39,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Sanford Health,15,8,63059,100.0,100.0,100.0,94.36,5.64,5.64,0.0,59505,175.0,175.0,175.0,175.0,0.0,175.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Martin's Point Health Care, Inc.",9,4,62135,100.0,100.0,100.0,100.0,100.0,100.0,0.0,62135,142.16,150.0,100.0,150.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Lumeris Group Holdings Corporation,14,13,61325,99.63,99.63,99.63,99.63,100.0,99.63,99.63,61101,197.88,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Cambia Health Solutions, Inc.",14,13,59725,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Allina Health and Aetna Insurance Holding Company,8,8,56200,100.0,100.0,100.0,100.0,100.0,100.0,0.0,56200,210.71,225.0,175.0,225.0,0.0,225.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Clever Care Health Plan, Inc.",6,4,55496,100.0,100.0,100.0,100.0,100.0,100.0,100.0,55496,303.59,300.0,300.0,350.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Astiva Health Holdings Incorporated,8,6,55123,100.0,100.0,100.0,100.0,100.0,100.0,100.0,55123,92.2,62.5,62.5,150.0,100.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Imperial Health Plan of California,4,3,54884,99.14,99.14,99.14,99.14,100.0,99.14,0.0,54411,500.0,500.0,500.0,500.0,0.0,500.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Universal Health Services, Inc.",30,27,52500,100.0,100.0,100.0,100.0,100.0,100.0,0.0,52500,146.16,100.0,100.0,200.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Triton Health Systems, L.L.C.",9,8,50975,100.0,100.0,100.0,100.0,100.0,100.0,0.0,50975,124.83,100.0,100.0,150.0,0.0,175.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,BlueCross BlueShield of South Carolina (BCBSSC),7,7,49659,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,CAPITAL BLUE CROSS,35,35,48299,100.0,100.0,100.0,100.0,100.0,100.0,0.0,48299,125.0,125.0,125.0,125.0,0.0,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Blue Cross Blue Shield of Arizona,6,4,46926,100.0,100.0,100.0,100.0,100.0,100.0,0.0,46926,209.14,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Baylor Scott & White Health,11,11,46152,100.0,100.0,100.0,100.0,100.0,100.0,0.0,46152,139.61,125.0,115.0,150.0,0.0,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Zing Health Consolidator, Inc",36,33,45695,100.0,100.0,100.0,100.0,100.0,100.0,9.57,45695,296.16,300.0,300.0,350.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"CareFirst, Inc.",6,4,44839,100.0,100.0,100.0,19.19,100.0,100.0,0.0,8604,150.0,150.0,150.0,150.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Intermountain Health Care, Inc.",13,10,44101,100.0,100.0,100.0,100.0,100.0,100.0,0.0,44101,196.46,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"LMC Family Holdings, LLC",4,4,41008,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Louisiana Health Service & Indemnity Company,12,12,39574,100.0,100.0,80.08,80.08,100.0,100.0,0.0,31692,117.44,100.0,100.0,100.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,INLAND EMPIRE HEALTH PLAN,1,1,38614,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Gemstone Holdings, Inc.",8,8,36136,100.0,100.0,100.0,0.0,83.14,83.14,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,St Francis Health System & St John Health System,6,5,35897,100.0,100.0,100.0,100.0,100.0,100.0,0.0,35897,282.84,300.0,200.0,300.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Health First Shared Services, Inc.",7,7,35673,100.0,100.0,100.0,100.0,100.0,100.0,0.0,35673,284.43,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"HealthPartners, Inc.",10,10,34134,99.95,80.85,66.28,47.18,100.0,80.85,0.0,16104,150.0,150.0,150.0,150.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,ATRIO Health Plans,15,15,33234,100.0,100.0,100.0,100.0,100.0,100.0,0.0,33234,175.31,200.0,150.0,200.0,5.96,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Local Initiative Health Authority for LA County,1,1,30722,100.0,100.0,100.0,100.0,100.0,100.0,0.0,30722,250.0,250.0,250.0,250.0,100.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,General Catalyst Group Management Holdings LP,6,6,30517,100.0,100.0,100.0,100.0,100.0,100.0,0.0,30517,208.41,200.0,200.0,200.0,0.0,262.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"MVP Health Care, Inc.",10,7,30450,100.0,100.0,100.0,100.0,100.0,100.0,0.0,30450,165.25,175.0,150.0,175.0,0.0,162.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Horizon Mutual Holdings, Inc",2,1,29071,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,PacificSource,7,4,28249,100.0,85.37,100.0,100.0,100.0,85.37,0.0,28249,78.24,67.5,67.5,67.5,89.77,72.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Thomas Jefferson University,10,8,27255,100.0,100.0,100.0,0.0,100.0,100.0,46.16,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Athena Healthcare Holdings, LLC",19,18,27123,100.0,100.0,100.0,100.0,100.0,100.0,64.9,27123,327.13,350.0,300.0,350.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Independent Health Association, Inc.",7,6,25705,100.0,100.0,100.0,100.0,100.0,100.0,0.0,25705,198.11,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"BayCare Health System, Inc.",2,2,21986,100.0,100.0,0.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Ultimate Healthcare Holdings, LLC",16,15,21956,100.0,100.0,100.0,100.0,100.0,100.0,100.0,21956,300.0,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,University of Wisconsin Hospitals and Clincs Autho,19,19,21238,100.0,100.0,93.05,93.05,100.0,100.0,0.0,19763,207.5,175.0,175.0,250.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Fallon Community Health Plan, Inc.",13,13,21198,100.0,51.79,100.0,100.0,20.79,10.77,17.82,21198,271.96,150.0,150.0,403.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Elderplan, Inc.",4,4,20515,100.0,51.75,100.0,100.0,100.0,51.75,92.75,20515,456.12,350.0,350.0,600.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Medical Associates Clinic, P.C.",13,12,19533,100.0,100.0,0.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Orange County Health Authority,1,1,19323,100.0,100.0,100.0,100.0,100.0,100.0,0.0,19323,250.0,250.0,250.0,250.0,100.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Banner Health,3,3,18355,100.0,100.0,100.0,100.0,100.0,100.0,0.0,18355,159.64,200.0,100.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Hawaii Medical Service Association,5,3,16265,100.0,100.0,100.0,100.0,31.32,31.32,0.0,16265,165.66,150.0,150.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"DOCTORS HEALTHCARE PLANS, INC.",9,4,14931,100.0,100.0,100.0,100.0,100.0,100.0,0.0,14931,399.87,400.0,400.0,400.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,New York City Health and Hospitals Corporation,3,3,14771,100.0,0.0,100.0,100.0,,0.0,0.0,14771,500.0,500.0,500.0,500.0,0.0,500.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,USAble Mutual Insurance Company,4,4,14673,100.0,100.0,100.0,100.0,100.0,100.0,0.0,14673,142.9,150.0,150.0,150.0,0.0,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Baystate Health, Inc.",8,6,14615,100.0,100.0,100.0,100.0,100.0,100.0,0.0,14615,131.4,125.0,125.0,150.0,100.0,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"LifeBridge Health, Inc.",7,7,14114,100.0,100.0,100.0,100.0,100.0,100.0,0.0,14114,189.19,200.0,150.0,225.0,29.65,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Aultman Health Foundation,4,4,13950,100.0,100.0,100.0,100.0,100.0,100.0,0.0,13950,120.92,150.0,75.0,150.0,97.37,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Presbyterian Healthcare Services,3,3,13449,100.0,100.0,100.0,100.0,100.0,100.0,0.0,13449,250.0,275.0,200.0,275.0,0.0,275.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"The Health Plan of West Virginia, Inc.",8,8,13224,100.0,100.0,100.0,100.0,100.0,100.0,0.0,13224,164.13,150.0,150.0,200.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Johns Hopkins Healthcare LLC,8,6,13138,100.0,100.0,100.0,100.0,100.0,100.0,0.0,13138,234.48,250.0,200.0,250.0,0.65,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"CareOregon, Inc.",1,1,13136,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"West Virginia United Health System, Inc.",9,8,12959,100.0,100.0,100.0,100.0,100.0,100.0,100.0,12959,233.83,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,The Regents of the University of California,2,2,11964,100.0,100.0,100.0,100.0,100.0,100.0,67.74,11964,217.74,250.0,150.0,250.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SANTA CLARA COUNTY HEALTH AUTHORITY,1,1,11956,100.0,100.0,100.0,100.0,100.0,100.0,0.0,11956,100.0,100.0,100.0,100.0,100.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Champion Health Plans-USA, LLC.",16,10,11756,100.0,100.0,100.0,100.0,100.0,100.0,0.0,11756,350.0,350.0,350.0,350.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Community Health Group,2,2,11080,100.0,100.0,100.0,100.0,100.0,100.0,0.0,11080,487.38,500.0,500.0,500.0,0.0,400.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"SIHO Holding, Inc.",4,4,10866,100.0,100.0,100.0,100.0,100.0,100.0,0.0,10866,261.86,250.0,250.0,250.0,0.0,275.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,NEIGHBORHOOD HEALTH PLAN OF RHODE ISLAND,2,2,10832,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Village Care of New York, Inc.",3,3,10322,100.0,100.0,100.0,100.0,100.0,100.0,72.08,10322,349.26,350.0,350.0,350.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Sentara Health Care (SHC),2,2,10082,100.0,100.0,100.0,100.0,100.0,100.0,0.0,10082,394.37,400.0,400.0,400.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Eternal Health of Delaware, Inc.",7,6,10027,100.0,100.0,100.0,100.0,100.0,100.0,0.0,10027,200.0,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Rifkin Managed Care Holding, LLC",14,5,9594,100.0,100.0,100.0,100.0,100.0,100.0,0.0,9594,378.54,500.0,300.0,500.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Blue Cross Blue Shield of Kansas,4,4,9406,100.0,100.0,100.0,100.0,100.0,100.0,0.0,9406,154.03,150.0,150.0,150.0,0.0,175.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Gold Kidney Health Plan,15,10,9155,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Blue Cross Blue Shield of Nebraska,3,1,8857,100.0,100.0,100.0,100.0,100.0,100.0,0.0,8857,100.0,100.0,100.0,100.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Community Health Plan of Washington,2,2,8770,100.0,100.0,100.0,100.0,100.0,100.0,0.0,8770,407.44,500.0,250.0,500.0,0.0,375.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Health Plan of San Mateo,1,1,8446,100.0,100.0,100.0,100.0,100.0,100.0,0.0,8446,175.0,175.0,175.0,175.0,0.0,175.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Montage Health,4,4,8049,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Mitchell Family Office,19,13,7650,100.0,100.0,100.0,100.0,100.0,100.0,0.0,7650,311.72,300.0,300.0,325.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Longevity Health Founders, LLC",8,7,5935,100.0,100.0,100.0,100.0,100.0,100.0,0.0,5935,141.67,150.0,125.0,162.5,100.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Chinese Hospital Association,4,4,5688,100.0,100.0,100.0,100.0,65.12,65.12,0.0,5688,71.5,75.0,75.0,75.0,100.0,62.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Denver Health and Hospital Authority,2,2,5120,100.0,100.0,100.0,100.0,100.0,100.0,0.0,5120,227.49,220.0,220.0,235.0,0.0,227.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,CoxHealth,3,3,4334,100.0,100.0,100.0,100.0,100.0,100.0,0.0,4334,200.0,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"EmblemHealth, Inc.",9,4,4101,100.0,100.0,100.0,100.0,100.0,100.0,0.0,4101,300.0,300.0,300.0,300.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Verda Healthcare, Inc.",6,6,3921,100.0,100.0,100.0,100.0,100.0,100.0,0.0,3921,281.89,300.0,250.0,300.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Curana Health Holdings, LLC",10,9,3902,100.0,100.0,100.0,100.0,100.0,100.0,0.0,3902,234.46,225.0,200.0,250.0,0.0,237.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"SNP Holdings, LLC",5,3,3800,100.0,100.0,100.0,100.0,100.0,100.0,0.0,3800,314.77,325.0,300.0,325.0,0.0,325.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"UNICO Services, Inc.",6,4,3635,100.0,100.0,100.0,100.0,100.0,100.0,0.0,3635,297.48,250.0,250.0,300.0,0.0,400.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Mass General Brigham Incorporated,5,3,3324,80.93,80.93,80.93,80.93,100.0,80.93,0.0,2690,200.0,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Associated Care Ventures, Inc.",3,2,3314,100.0,100.0,100.0,100.0,100.0,100.0,0.0,3314,278.42,230.0,230.0,400.0,0.0,230.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,(no parent org in CPSC contract info),135,5,3085,100.0,100.0,100.0,100.0,100.0,100.0,0.0,3085,206.87,200.0,150.0,250.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Liberty Healthcare Insurance,3,2,2978,100.0,100.0,100.0,38.08,61.92,61.92,61.92,1134,450.0,450.0,450.0,450.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,PrimeWest Rural MN Health Care Access Initiative,2,2,2972,100.0,0.0,100.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"DLP Marquette Health Plan, LLC",1,1,2960,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Regency ISNP Holdings LLC,2,1,2849,100.0,100.0,100.0,100.0,100.0,100.0,0.0,2849,100.0,100.0,100.0,100.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Hamaspik of Rockland County, Inc.",2,2,2812,100.0,100.0,100.0,100.0,100.0,100.0,0.0,2812,100.0,100.0,100.0,100.0,100.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Select Founders, LLC",2,1,2630,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,450.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,AlohaCare,1,1,2604,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"AllCare Health, Inc.",1,1,2499,100.0,0.0,100.0,100.0,,0.0,0.0,2499,280.0,280.0,280.0,280.0,100.0,280.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"The Schroer Group, Inc.",1,1,2453,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,El Paso County Hospital District,4,4,2200,100.0,100.0,100.0,100.0,96.59,96.59,0.0,2200,344.89,300.0,300.0,400.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,McLaren Health Care Corporation,3,3,1990,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Perennial Consortium, LLC",9,7,1657,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1657,196.64,150.0,150.0,300.0,3.38,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SAN FRANCISCO HEALTH AUTHORITY,1,1,1630,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1630,300.0,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Kern Health Systems (KHS),1,1,1626,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1626,300.0,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,South Country Health Alliance,2,2,1526,100.0,0.0,100.0,100.0,,0.0,0.0,1526,148.8,148.8,148.8,148.8,0.0,148.8
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Troy Holdings, Inc.",2,2,1520,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1520,200.0,200.0,200.0,200.0,0.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SANTA CRUZ MONTEREY MERCED SAN BENITO MARIPOSA MAN,1,1,1394,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1394,100.0,100.0,100.0,100.0,100.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Missouri Healthcare Advisors, LLC",2,1,1359,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1359,300.0,300.0,300.0,300.0,0.0,325.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Samaritan Health Services, Inc.",1,1,1344,100.0,100.0,100.0,0.0,0.0,0.0,100.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SANTA BARBARA SAN LUIS OBISPO REGIONAL HEALTH AUTH,1,1,1316,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1316,200.0,200.0,200.0,200.0,100.0,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Harris County Hospital District,5,4,1239,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1239,350.0,350.0,350.0,350.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Group Health Cooperative of Eau Claire,2,2,1181,79.76,79.76,79.76,79.76,100.0,79.76,0.0,942,250.0,250.0,250.0,250.0,0.0,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Independent Living Systems, LLC",5,5,1167,100.0,100.0,8.65,8.65,100.0,100.0,0.0,101,400.0,400.0,400.0,400.0,0.0,400.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Marquis Companies I, Inc.",3,2,1085,100.0,100.0,100.0,100.0,100.0,100.0,25.35,1085,300.0,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"BrightSpring Health Services, Inc.",2,1,1076,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1076,275.0,275.0,275.0,275.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,First Sacramento Capital Funding LLC,3,1,968,100.0,100.0,100.0,100.0,100.0,100.0,0.0,968,100.0,100.0,100.0,100.0,0.0,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Bexar County Hospital District,3,3,946,100.0,100.0,100.0,100.0,100.0,100.0,0.0,946,211.02,200.0,200.0,200.0,0.0,275.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Contra Costa Health Services,1,1,846,100.0,100.0,100.0,100.0,100.0,100.0,0.0,846,100.0,100.0,100.0,100.0,100.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Ventura County Medi-Cal Managed Care Commission,1,1,788,100.0,100.0,100.0,100.0,100.0,100.0,0.0,788,350.0,350.0,350.0,350.0,0.0,350.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Kansas Superior Select,2,2,720,100.0,100.0,100.0,100.0,100.0,100.0,0.0,720,277.19,300.0,225.0,300.0,0.0,262.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,IMPERIAL COUNTY LOCAL HEALTH AUTHORITY,1,1,639,100.0,100.0,100.0,100.0,100.0,100.0,0.0,639,125.0,125.0,125.0,125.0,100.0,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,VISITING NURSE ASSOCIATION OF CENTRAL NEW YORK,3,2,589,100.0,100.0,100.0,100.0,100.0,100.0,0.0,589,473.01,350.0,350.0,700.0,0.0,700.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,AIDS Healthcare Foundation,1,1,586,100.0,100.0,100.0,100.0,100.0,100.0,0.0,586,400.0,400.0,400.0,400.0,0.0,400.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"ISNP Holdings, LLC",2,1,535,100.0,100.0,100.0,100.0,100.0,100.0,0.0,535,225.0,225.0,225.0,225.0,0.0,225.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SAN JOAQUIN COUNTY HEALTH COMMISSION,1,1,441,100.0,100.0,100.0,0.0,100.0,100.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Itasca County,1,1,355,0.0,0.0,0.0,0.0,,0.0,0.0,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Alameda Alliance for Health,1,1,341,100.0,100.0,100.0,100.0,100.0,100.0,0.0,341,75.0,75.0,75.0,75.0,100.0,75.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Singh Holdings LLC,1,1,271,100.0,100.0,100.0,100.0,100.0,100.0,0.0,271,300.0,300.0,300.0,300.0,0.0,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Chapters CareNu Inc,4,1,159,100.0,100.0,100.0,100.0,100.0,100.0,0.0,159,125.0,125.0,125.0,125.0,100.0,152.5
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Elite Health Systems, Inc.",2,1,24,100.0,100.0,100.0,100.0,100.0,100.0,0.0,24,250.0,250.0,250.0,250.0,0.0,175.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,1818 WESTERN LLC,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"A&D Charitable Foundation, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Advocates for a Healthy Community, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,AgeWell PACE,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Aging & In-Home Services of Northeast Indiana, Inc",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Altamed Health Services Corporation,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Amarillo Multisvc Ctr Fr the Aging Inc,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"American Health Management, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"American Healthcare Systems, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Appalachian Agency for Senior Citizens, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Asbury Communities, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Ascension Health Alliance,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"AtlantiCare Health Services, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Baptist Health (Arkansas),0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Bethesda Foundation,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Bienvivir Senior Health Services,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Blue Ridge Hospice, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Bluestem Communities, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"BoldAge PACE, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,CHINATOWN SERVICE CENTER,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Cambridge Health Alliance,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Capital Healthcare, INC.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Care Resources,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"CaroMont Health, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Catholic Charities Archdiocese of New Orleans,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Catholic Health Care System,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Catholic Health System, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Center For Elders Independence,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Center for Family Health and Education,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"CenterLight Health System, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Centra Health, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Centro de Salud de la Comunidad de San Ysidro,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Chapters Health System, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Cherokee Nation Comprehensive Care Agency,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"CitiPACE Holding Company, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Clinicas de Salud del Pueblo, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Community Care of Western New York, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Community Hospice of Northeast Florida, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Community PACE at Home, Inc",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Comprehensive Senior Care Corporation,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Element Care INC.,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Element Care, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Empath Health, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Esperanza Health Centers,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,EveryAge,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Family Health Centers of San Diego,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Family Healthcare Network,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Franciscan Alliance, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Franciscan Missionaries of Our Lady Health System,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Gary and Mary West Senior Services, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Golden Valley Health Centers,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"HCA Healthcare, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Harbor Health Services, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Health Association of Niagara County, Incorp.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"High Desert PACE, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Hopewest,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Hosparus Health Inc,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Hospice of Metro Denver, Inc",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Hospice of the Bluegrass, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Humboldt Senior Resource Center, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Immanuel,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Innovative Integrated Health, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Inspira Health Network, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,International Community Health Services,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Iowa Health System,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,K-DAY INC,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"LIFE COORDINATED COMMONWEALTH PACE, Inc",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"LIFE Senior Services, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Lawndale Christian Health Center,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,LifeCircles,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Living Independence for the Elderly Pittsburgh Inc,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Loma Linda University Medical Center,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Loretto Management Corporation,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Los Angeles Jewish Home for the Aging,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Lubbock Regional Mental Health,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Lutheran SeniorLife,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Lutheran Social Ministries of New Jersey,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,McGregor at Overlook,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Miami Jewish Health Systems, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Midland Care Connection, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Midwest Christian Villages, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Milford Wellness Village PACE, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Morse Life Home Care, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Mount Sinai Medical Center of Florida, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Mountain Empire Older Citizens, Inc",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,MultiCare Health Systems,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,NEIGHBORHEALTH CORPORATION,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Neighborhood HealthCare,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,North East Medical Services,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Northland Healthcare Alliance,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,OSF Healthcare System,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"On Lok, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"One Senior Care, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Orangeburg Senior Helping Center, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,PACE @ Home,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"PACE AT HUDSON HEADWATERS, INC.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"PACE Central Michigan, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,PACE North,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,PACE Northeast Michigan,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,PACE Organization of Rhode Island,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"PACE of Southwest Michigan, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"PACE of the Southern Piedmont, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"PIEDMONT HEALTH SERVICES, INC.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Pennsylvania PACE, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Prisma Health,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Providence Health & Services,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Region VII Area Agency on Aging, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Reid Hospital & Health Care Services, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Rochester Regional Health,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,SFH PACE Holdings LLC,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Seen Health San Gabriel Valley, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Senior LIFE Altoona, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Senior LIFE Greensburg, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Senior LIFE Lehigh Valley, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Senior LIFE York, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"SeniorLife Washington, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Serenity Care, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,St. Bernard's Healthcare,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,St. Joseph Home Care Network,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,St. Paul's Episcopal Home,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Sutter Valley Hospitals,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Swope Health Services,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,TRU Community Care,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,The Johns Hopkins Health System Corporation,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Total Community Options, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"TriHealth, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Tungsten Health Holdings, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"United Methodist Retirement Communities, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Uphams Corner Health Committee, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Utd Methodist Retirement Communities of SE MI,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Valir PACE Virginia, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Valir PACE, LLC.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Valley PACE, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Vista Community Clinic,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Volunteers of America National Services,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,Washington Regional Medical System,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,WelbeHealth LLC.,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"Well-Spring Services, Inc.",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,"WellQuest River Valley, LLC",0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),parent_org,West Baltimore PACE Community Coalition LLC,0,0,0,,,,,,,,0,,,,,,

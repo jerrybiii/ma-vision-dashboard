@@ -52,7 +52,7 @@ def inject_css() -> None:
 
 
 def badge(kind: str, text: str | None = None) -> str:
-    text = text or {"approx": C.BADGE_2027, "actual": "2026 (actual — Nov 2026 CPSC)", "free": "FREE", "gated": "🔒 GATED"}[kind]
+    text = text or {"approx": C.BADGE_2027, "actual": C.BADGE_2026, "free": "FREE", "gated": "🔒 GATED"}[kind]
     return f'<span class="badge badge-{kind}">{html.escape(text)}</span>'
 
 
@@ -125,6 +125,53 @@ def render_table(df: pd.DataFrame, feature: str, key: str, column_config: dict |
     st.dataframe(df, column_config=column_config, hide_index=hide_index, width="stretch", height=height, key=key)
     if n:
         st.download_button("⬇ Download CSV", df.to_csv(index=False).encode(), file_name=filename, mime="text/csv", key=f"{key}_dl")
+
+
+# ---------------------------------------------------------------------------------------
+# Data-as-of
+# ---------------------------------------------------------------------------------------
+def _weights_2027_txt(d: dict) -> str:
+    if d["weights_2027_approximated"]:
+        return f"approximated ({d['short_2027']} CPSC weights mapped through the CMS 2027 plan crosswalk)"
+    return "actual (not approximated)"
+
+
+def data_as_of_sidebar() -> None:
+    """Sidebar 'Data as of' block, driven by data/DATA_MANIFEST.json via config.data_as_of()."""
+    d = C.data_as_of()
+    st.markdown("**Data as of**")
+    lines = [f"- 2026 weights: **{d['label_2026']}**",
+             f"- 2027 weighting month: **{d['label_2027']}**",
+             f"- 2027 weights: {_weights_2027_txt(d)}",
+             f"- Snapshot: **{d['snapshot_date']}**"]
+    st.markdown("\n".join(lines))
+    with st.expander("Plan years & sources"):
+        rows = [f"- **{y['year']}**{' (approx.)' if y['approx'] else ''}: {y['pbp_release']} · {y['enrollment_label']}"
+                for y in d["plan_years"]]
+        st.markdown("\n".join(rows) if rows else "No plan-year metadata available.")
+        if not d["manifest_present"]:
+            st.caption("No DATA_MANIFEST.json for this snapshot; snapshot date = newest bundled data file.")
+
+
+def data_as_of_note(tab: str = "") -> None:
+    """Short data-as-of note shown at the top of each tab."""
+    d = C.data_as_of()
+    pbp = {y["year"]: y for y in d["plan_years"]}
+    pbp_txt = "; ".join(f"{y}: {pbp[y]['pbp_release'].replace('CMS ', '')}" for y in (2026, 2027) if y in pbp)
+    hist = ""
+    if tab == "national":
+        hist = " 2020–2025 trend years use each year's own November CPSC enrollment."
+    st.caption(
+        f"📅 Data as of snapshot {d['snapshot_date']} · Plan years 2026 & 2027"
+        + (f" ({pbp_txt})" if pbp_txt else "")
+        + f" · 2026 weights: {d['label_2026']} · 2027 weights: {d['label_2027']}, {_weights_2027_txt(d)}.{hist}"
+    )
+
+
+def data_as_of_footer() -> str:
+    d = C.data_as_of()
+    return (f"Data as of snapshot {d['snapshot_date']} · 2026: {d['label_2026']} · 2027: {d['label_2027']} · "
+            f"2027 weights {'approximated via CMS crosswalk' if d['weights_2027_approximated'] else 'actual'}.")
 
 
 def page_header() -> None:

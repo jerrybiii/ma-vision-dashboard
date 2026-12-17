@@ -40,18 +40,58 @@ def guard(name, fn):
 
 print("DATA_DIR =", C.DATA_DIR)
 t0 = time.time()
+# ------------------------------------------------------------------ data snapshot / manifest
+print(f"Enrollment vintage: {C.ENROLLMENT_MONTH} ({C.ENROLLMENT_MONTH_SOURCE}); plan-year weighting months: {C.YEAR_ENROLLMENT_MONTH}")
+truth("all required data files resolved", not C.MISSING_DATA_FILES, str(C.MISSING_DATA_FILES) if C.MISSING_DATA_FILES else f"{len(C.DATA_FILES)} files")
+for key, rel in sorted(C.DATA_FILES.items()):
+    truth(f"file present: {key}", (C.DATA_DIR / rel).is_file(), rel)
+if C.MANIFEST:
+    man_paths = {f["path"] for f in C.MANIFEST.get("files", [])}
+    truth("DATA_MANIFEST.json lists exactly the resolved files", man_paths == set(C.DATA_FILES.values()),
+          f"{len(man_paths)} manifest files")
+    truth("DATA_MANIFEST.json vintage matches resolved vintage", C.normalize_month(C.MANIFEST.get("enrollment_month", "")) == C.ENROLLMENT_MONTH,
+          C.MANIFEST.get("enrollment_month", ""))
+else:
+    print("       (info) no DATA_MANIFEST.json for this data dir")
+
 # ------------------------------------------------------------------ national
 tr = L.load_trend().set_index("year")
-check("2026 national eyewear % (trend file)", tr.loc[2026, C.COL_EYE], 94.71)
-check("2026 national mean annualized $ (trend file)", tr.loc[2026, C.COL_MEAN], 229.89)
-check("2027 approx eyewear % (trend file)", tr.loc[2027, C.COL_EYE], 91.24)
-check("2027 approx mean annualized $ (trend file)", tr.loc[2027, C.COL_MEAN], 195.78)
+# Reference headline figures published by MA Vision Analyst, keyed by refresh vintage (trend-file enrollment suffix).
+# Unknown vintages fall back to self-consistency + sanity ranges only.
+REFERENCE = {
+    "2026_11": {2026: {"eye": 94.71, "mean": 229.89}, 2027: {"eye": 91.24, "mean": 195.78}},
+    "2026_12": {2026: {"eye": 94.71, "mean": 229.89}, 2027: {"eye": 91.24, "mean": 195.84}},
+}
+STATE_REFERENCE = {
+    "2026_11": {("OH", 2026): 339.68, ("PR", 2026): 600.96},
+}
+HEADLINE = {}
+for y in (2026, 2027):
+    ew = L.load_enrollment_weighted(y)
+    h = ew[(ew.universe.str.startswith("non-EGHP")) & (ew.dim == "ALL")].iloc[0]
+    HEADLINE[y] = {"eye": float(h.pct_enr_supp_eyewear), "mean": float(h.allowance_annualized_wtd_mean),
+                   "basis": str(h.enrollment_basis)}
+    print(f"       HEADLINE {y}: eyewear {HEADLINE[y]['eye']:.2f}%  mean annualized ${HEADLINE[y]['mean']:.2f}  "
+          f"any-vision {tr.loc[y, C.COL_ANY]:.2f}%  enrollment {tr.loc[y, C.COL_ENR]:,.0f}  [{HEADLINE[y]['basis']}]")
+    # trend file vs the Analyst's enrollment-weighted national summary for that plan year
+    check(f"{y} eyewear % trend vs Analyst enrollment-weighted summary", tr.loc[y, C.COL_EYE], HEADLINE[y]["eye"])
+    check(f"{y} mean annualized $ trend vs Analyst enrollment-weighted summary", tr.loc[y, C.COL_MEAN], HEADLINE[y]["mean"])
+    ref = REFERENCE.get(C.ENROLLMENT_MONTH, {}).get(y)
+    if ref:
+        check(f"{y} national eyewear % (trend file) vs published reference", tr.loc[y, C.COL_EYE], ref["eye"])
+        check(f"{y} national mean annualized $ (trend file) vs published reference", tr.loc[y, C.COL_MEAN], ref["mean"])
+    # sanity ranges
+    truth(f"{y} eyewear % in plausible range 70-100", 70 <= tr.loc[y, C.COL_EYE] <= 100, f"{tr.loc[y, C.COL_EYE]:.2f}")
+    truth(f"{y} mean allowance in plausible range $50-$800", 50 <= tr.loc[y, C.COL_MEAN] <= 800, f"{tr.loc[y, C.COL_MEAN]:.2f}")
+    # the weighting month recorded in the data matches the resolved month for that plan year
+    ym = C.YEAR_ENROLLMENT_MONTH.get(y, "")
+    truth(f"{y} weighting month in data = resolved {ym}", ym.replace("_", "_") in HEADLINE[y]["basis"].replace("-", "_"), HEADLINE[y]["basis"])
 truth("trend covers 2020..2027", list(tr.index) == list(range(2020, 2028)), str(list(tr.index)))
 # independent recomputation from plan-level data (dashboard's own aggregation)
-for y, eye, mean in [(2026, 94.71, 229.89), (2027, 91.24, 195.78)]:
+for y in (2026, 2027):
     agg = A.aggregate_plans(L.load_plan_level(y)).iloc[0]
-    check(f"{y} eyewear % recomputed from plan-level", agg[C.COL_EYE], eye)
-    check(f"{y} mean allowance recomputed from plan-level", agg[C.COL_MEAN], mean)
+    check(f"{y} eyewear % recomputed from plan-level", agg[C.COL_EYE], float(tr.loc[y, C.COL_EYE]))
+    check(f"{y} mean allowance recomputed from plan-level", agg[C.COL_MEAN], float(tr.loc[y, C.COL_MEAN]))
     check(f"{y} any-vision % recomputed vs trend", agg[C.COL_ANY], tr.loc[y, C.COL_ANY])
     check(f"{y} $0 exam % recomputed vs trend", agg[C.COL_ZERO], tr.loc[y, C.COL_ZERO])
     check(f"{y} median recomputed vs trend", agg[C.COL_MEDIAN], tr.loc[y, C.COL_MEDIAN], 1e-9)
@@ -70,8 +110,14 @@ guard("allowance_chart", lambda: national.allowance_chart(df).to_json())
 # ------------------------------------------------------------------ geography
 st_df = geographic.state_compare()
 srow = st_df.set_index("state")
-check("OH 2026 mean annualized $", srow.loc["OH", f"{C.COL_MEAN}_2026"], 339.68)
-check("PR 2026 mean annualized $", srow.loc["PR", f"{C.COL_MEAN}_2026"], 600.96)
+truth("OH and PR present in state rollup", {"OH", "PR"} <= set(srow.index), str(sorted(set(["OH", "PR"]) - set(srow.index))) or "both present")
+for stt in ("OH", "PR"):
+    v26 = float(srow.loc[stt, f"{C.COL_MEAN}_2026"])
+    print(f"       (info) {stt} 2026 mean annualized ${v26:.2f}")
+    truth(f"{stt} 2026 mean allowance present and plausible", pd.notna(v26) and 50 <= v26 <= 1500, f"${v26:.2f}")
+    ref = STATE_REFERENCE.get(C.YEAR_ENROLLMENT_MONTH.get(2026, ""), {}).get((stt, 2026))
+    if ref is not None:
+        check(f"{stt} 2026 mean annualized $ vs published reference", v26, ref)
 truth("PR flagged territory", bool(srow.loc["PR", "territory"]))
 truth("51 state/territory rows (49 states + DC + PR)", len(st_df) == 51, str(len(st_df)))
 print(f"       (info) OH 2027 approx mean ${srow.loc['OH', f'{C.COL_MEAN}_2027']:.2f}; PR 2027 approx mean ${srow.loc['PR', f'{C.COL_MEAN}_2027']:.2f}")

@@ -82,7 +82,7 @@ def metric_chart(df: pd.DataFrame, metric: str, coverage: str) -> go.Figure:
     fig = go.Figure()
     if col == C.COL_ENR:
         act, apx = df[~df["is_approx"]], df[df["is_approx"]]
-        fig.add_bar(x=act["year"], y=act[col], marker_color=C.COLOR_2026, name="Actual (Nov CPSC)")
+        fig.add_bar(x=act["year"], y=act[col], marker_color=C.COLOR_2026, name="Actual (CPSC)")
         fig.add_bar(x=apx["year"], y=apx[col], marker=dict(color="rgba(224,138,0,.35)", line=dict(color=C.COLOR_2027, width=2)),
                     marker_pattern_shape="/", name="2027 approx.")
         fig.update_yaxes(tickformat="~s")
@@ -96,6 +96,7 @@ def metric_chart(df: pd.DataFrame, metric: str, coverage: str) -> go.Figure:
 
 # ------------------------------- render ---------------------------------------------
 def render(coverage: str, metric: str) -> None:
+    ui.data_as_of_note("national")
     k = national_kpis()
     k25, k26, k27 = k[2025], k[2026], k[2027]
     ui.header("National headline KPIs", "Headline universe: non-employer (non-EGHP) plans filing PBP B17 · enrollment-weighted.", "national_trends")
@@ -114,7 +115,7 @@ def render(coverage: str, metric: str) -> None:
     st.markdown("<div style='height:.7rem'></div>", unsafe_allow_html=True)
     st.markdown(f"**2027 approximation** &nbsp;{ui.badge('approx')} &nbsp;<span class='section-note'>change vs 2026 actual</span>", unsafe_allow_html=True)
     row(k27, k26, "approx", "2027", "2026")
-    st.caption("2027 enrollment change is not a market trend: it reflects 2026 Nov enrollment carried through the plan crosswalk "
+    st.caption(f"2027 enrollment change is not a market trend: it reflects {C.ENROLLMENT_SHORT} enrollment carried through the plan crosswalk "
                "(terminated plans' enrollees drop out, new 2027 plans have no weight).")
 
     st.markdown("---")
@@ -140,12 +141,12 @@ def render(coverage: str, metric: str) -> None:
 
     with st.expander("Methodology & caveats", expanded=False):
         st.markdown(
-            """
+            f"""
 **Headline universe.** Non-employer-group (non-EGHP) plans that completed PBP Section B17 (vision). Employer plans almost never detail supplemental vision in PBP (~1%), so including them would deflate coverage (all-plan sensitivity: 2026 any-vision 83.2% vs 98.9% headline). PACE/MSA plans that leave B17 blank are excluded rather than counted as "no vision".
 
-**Enrollment weighting.** Each year uses the **November CPSC** enrollment of that year (contract/plan/county sum). CPSC cells showing `*` (1–10 enrollees) are counted as 0 (≈1% undercount vs plan-level totals). Plans with no enrollment match drop out of the denominator. Plan enrollment is split equally across segments.
+**Enrollment weighting.** Each historical year (2020–2025) uses that year's **November CPSC** enrollment; the 2026 plan year uses the **{C.LONG_2026} CPSC** enrollment and the 2027 approximation uses the **{C.LONG_2027} CPSC** enrollment (contract/plan/county sum). CPSC cells showing `*` (1–10 enrollees) are counted as 0 (≈1% undercount vs plan-level totals). Plans with no enrollment match drop out of the denominator. Plan enrollment is split equally across segments.
 
-**2027 is an approximation.** No CY2027 enrollment exists yet (first month is Jan 2027). 2027 benefits are real filings (CMS PBP, Oct 2026) but weighted by **Nov 2026 enrollment mapped through the CMS 2027 plan crosswalk**. Terminated plans' enrollees (~6.6%) are lost, new plans have weight 0, and members switching plans are not modeled. Plan-level 2027 enrollment ≈ 27.8M vs ≈ 30.2M in 2026; the county-level 2027 approximation (27.0M) additionally drops enrollment where no destination plan serves the county.
+**2027 is an approximation.** No CY2027 enrollment exists yet (first month is Jan 2027). 2027 benefits are real filings (CMS PBP, Oct 2026) but weighted by **{C.ENROLLMENT_LONG} enrollment mapped through the CMS 2027 plan crosswalk**. Terminated plans' enrollees (~6.6%) are lost, new plans have weight 0, and members switching plans are not modeled. Plan-level 2027 enrollment ≈ 27.8M vs ≈ 30.2M in 2026; the county-level 2027 approximation (27.0M) additionally drops enrollment where no destination plan serves the county.
 
 **Suppressed county cells.** County enrollment cells of 1–10 are suppressed by CMS (`*`) and counted as 0, so tiny counties can show unstable shares — filter on enrollment before ranking counties.
 

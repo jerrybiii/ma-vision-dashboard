@@ -1,0 +1,19 @@
+year,enrollment_basis,universe,dim,value,plans_b17_answered,plans_with_enrollment,enrollment_in_universe,pct_enr_any_supp_vision,pct_enr_routine_exam,pct_enr_supp_eyewear,pct_enr_eyewear_with_dollar_allowance,pct_enr_routine_exam_zero_copay_of_exam_covered,pct_enr_zero_copay_routine_exam_of_all,pct_enr_vision_in_combined_allowance,enr_with_annualized_allowance,allowance_annualized_wtd_mean,allowance_annualized_wtd_median,allowance_annualized_wtd_p25,allowance_annualized_wtd_p75,pct_enr_allowance_every_2yrs_of_allowance_plans,allowance_annualized_unwtd_median_same_plans
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),ALL,ALL,5560,4658,27821906,98.41,97.64,91.24,87.11,97.14,94.85,4.44,24207945,195.84,150.0,100.0,250.0,21.42,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,all plans incl. EGHP (sensitivity),ALL,ALL,6927,4952,33480271,81.78,81.14,75.82,72.39,97.14,78.83,3.69,24209038,195.84,150.0,100.0,250.0,21.41,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_category,Cost,39,38,189666,96.76,96.76,63.96,63.96,100.0,96.76,0.0,121319,113.76,100.0,100.0,125.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_category,MA non-SNP,3552,3033,19467104,99.22,99.22,89.7,85.89,96.05,95.3,3.76,16720256,166.24,125.0,100.0,200.0,25.41,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_category,MSA,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_category,PACE,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_category,SNP,1969,1587,8165136,96.52,93.91,95.55,90.57,99.82,93.75,6.19,7366371,264.4,250.0,200.0,300.0,12.7,275.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,1876 Cost,39,38,189666,96.76,96.76,63.96,63.96,100.0,96.76,0.0,121319,113.76,100.0,100.0,125.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,HMO,2531,2074,11233498,97.2,95.38,86.99,80.48,95.29,90.89,8.05,9011413,244.73,200.0,150.0,300.0,3.9,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,HMOPOS,1152,1011,7823895,99.45,99.32,94.68,94.33,98.66,98.0,2.16,7380539,169.63,125.0,100.0,200.0,46.83,125.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,Local PPO,1786,1483,8427994,99.07,99.07,94.42,89.8,97.99,97.08,1.93,7567962,165.36,150.0,100.0,200.0,17.64,200.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,MSA,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,National PACE,0,0,0,,,,,,,,0,,,,,,
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,PFFS,11,11,26332,100.0,100.0,100.0,100.0,100.0,100.0,0.0,26332,101.68,100.0,100.0,100.0,0.0,100.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),plan_type,Regional PPO,41,41,120521,100.0,100.0,83.29,83.29,100.0,100.0,0.0,100380,157.06,125.0,100.0,150.0,41.92,150.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),snp_type,C-SNP,754,490,1836756,100.0,100.0,97.48,95.98,100.0,100.0,5.86,1762951,197.94,150.0,100.0,300.0,42.44,250.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),snp_type,D-SNP,1052,986,6202011,95.5,92.07,94.99,88.88,99.78,91.87,6.4,5483815,285.04,275.0,200.0,350.0,3.31,300.0
+2027,APPROXIMATION cpsc 2026_12 via crosswalk,non-EGHP (headline),snp_type,I-SNP,163,111,126369,95.98,95.98,95.13,94.65,99.07,95.08,0.22,119605,297.88,300.0,250.0,370.0,5.14,300.0
