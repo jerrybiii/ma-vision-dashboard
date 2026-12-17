@@ -114,6 +114,7 @@ def org_compare_chart(m: pd.DataFrame, col: str, label: str, n: int) -> go.Figur
 
 # ------------------------------- render ---------------------------------------------
 def render(coverage: str, metric: str) -> None:
+    ui.data_as_of_note("carrier")
     mode_view = ui.view_mode()
     col = C.metric_column(metric, coverage)
     label = C.metric_label(metric, coverage)
@@ -149,7 +150,7 @@ def render(coverage: str, metric: str) -> None:
 
     n = st.slider("Carriers in comparison chart", 5, 20, 10, key="car_topn")
     st.plotly_chart(org_compare_chart(orgs, col, label, n), width="stretch", key="car_chart")
-    st.caption("Bars are ranked by 2026 enrollment; the amber hatched bar is the 2027 approximation (Nov 2026 weights via CMS crosswalk).")
+    st.caption(f"Bars are ranked by 2026 enrollment; the amber hatched bar is the 2027 approximation ({C.ENROLLMENT_SHORT} weights via CMS crosswalk).")
 
     # ---------- org KPIs ----------
     st.markdown("---")

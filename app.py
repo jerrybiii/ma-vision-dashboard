@@ -34,6 +34,8 @@ with st.sidebar:
         gated = [f["label"] for f in C.FEATURES.values() if f["tier"] == C.GATED]
         st.markdown("**Free (high-level)**\n" + "\n".join(f"- {x}" for x in free))
         st.markdown("**Gated (granular)**\n" + "\n".join(f"- 🔒 {x}" for x in gated))
+    st.markdown("---")
+    ui.data_as_of_sidebar()
     st.caption(f"Data: `{C.DATA_DIR}` (read-only)")
 
 # ----------------------------------- main ---------------------------------------------
@@ -47,4 +49,4 @@ with t3:
     carrier.render(coverage, metric)
 
 st.markdown("---")
-st.caption(f"Source: CMS PBP benefits files & Nov CPSC enrollment, processed by MA Vision Analyst. {C.BADGE_2027}.")
+st.caption(f"Source: CMS PBP benefits files & CPSC enrollment, processed by MA Vision Analyst. {ui.data_as_of_footer()} {C.BADGE_2027}.")

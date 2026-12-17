@@ -139,6 +139,7 @@ def bar_topbottom(d: pd.DataFrame, col: str, mode: str, n: int, label: str, prev
 
 # ------------------------------- render ---------------------------------------------
 def render(coverage: str, metric: str) -> None:
+    ui.data_as_of_note("geographic")
     mode_view = ui.view_mode()
     col = C.metric_column(metric, coverage)
     label = C.metric_label(metric, coverage)
@@ -267,7 +268,7 @@ def render(coverage: str, metric: str) -> None:
                      ui.compare_card("Mean allowance/yr", crow[f"{C.COL_MEAN}_2026"], crow[f"{C.COL_MEAN}_2027"], "money"),
                      ui.compare_card("Median allowance/yr", crow[f"{C.COL_MEDIAN}_2026"], crow[f"{C.COL_MEDIAN}_2027"], "money0")])
 
-    ui.header("MA plans serving this county", "County enrollment per plan (Nov 2026 CPSC; 2027 = crosswalk approximation). Cells with 1–10 enrollees are suppressed by CMS and counted as 0.", "county_plans")
+    ui.header("MA plans serving this county", f"County enrollment per plan ({C.SHORT_2026} CPSC for 2026; 2027 = {C.SHORT_2027} weights via crosswalk approximation). Cells with 1–10 enrollees are suppressed by CMS and counted as 0.", "county_plans")
     if mode == C.LABEL_CHANGE:
         ty = st.radio("Plan table year", [2026, 2027], horizontal=True, format_func=lambda y: "2026 (Actual)" if y == 2026 else "2027 (Approx.)", key="geo_plan_year")
     else:

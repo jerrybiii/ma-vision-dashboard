@@ -51,13 +51,26 @@ Missing secrets files are handled gracefully for local runs.
 When MA Vision Analyst updates the pipeline, refresh `data/` and commit:
 
 ```bash
-scripts/sync_data.sh                   # copies from /workspace/ma-vision (default)
+scripts/sync_data.sh                   # newest COMPLETE enrollment-month vintage in /workspace/ma-vision
+scripts/sync_data.sh --list            # show vintages found in the source and whether each is complete
+MA_VISION_ENROLLMENT_MONTH=2026_12 scripts/sync_data.sh   # a specific vintage (also: --month 2026_12)
 scripts/sync_data.sh /path/to/source   # or another source folder
 venv/bin/python verify.py              # re-run checks against the refreshed data
 git add data && git commit -m "Refresh bundled data" && git push
 ```
 
-The script copies only the 16 files the dashboard reads and never modifies the source folder.
+The script copies only the 16 files the dashboard reads, never modifies the source folder, fails (copying nothing)
+if any required file is missing, removes bundled files from superseded vintages, and writes `data/DATA_MANIFEST.json`
+(source files, vintage, per-plan-year weighting month, file mtimes + sha256, sync timestamp, PBP metadata).
+
+**Enrollment month resolution (`config.py`).** Nothing hardcodes the month. The vintage defaults to the newest
+complete `enrYYYY_MM` found in the data dir and can be overridden with env var / Streamlit secret
+`MA_VISION_ENROLLMENT_MONTH`. Within a vintage, each plan year uses the weighting month the vintage's trend file
+records for it: the Dec 2026 refresh (`*_enr2026_12`) keeps **2026 on Nov 2026 weights** and weights
+**2027 (approx., crosswalk) with Dec 2026**, matching the Analyst's Dec 2026 briefing. Month-suffixed trend
+(`trend_..._enr2026_12_approx.csv`) and plan × county parquet (`vision_plan_county_2027_enr2026_12.parquet`)
+are picked up automatically. The sidebar **Data as of** block, the note at the top of each tab and the footer
+are driven by the manifest.
 
 ## Run locally
 
@@ -84,9 +97,9 @@ MA_VISION_DATA_DIR=./data PYTHONPATH=. venv/bin/python tests/smoke_apptest.py   
 
 ## Data used (bundled under `data/`, read-only)
 - `summary/trend_by_year_2020_2027_enrollment_weighted.csv` — national trends
-- `summary/enrollment_weighted_{2026,2027}_enr2026_11[_approx].csv` — enrollment-weighted national summaries
+- `summary/enrollment_weighted_{2026,2027}_enrYYYY_MM[_approx].csv` — enrollment-weighted national summaries
 - `summary/enrollment_weighted_*_by_parent_org.csv` — cross-check for the dashboard's own org aggregation
-- `summary/plan_level_enrollment_{2026,2027}_enr2026_11[_approx].csv` — plan-level vision benefits **with enrollment** (carrier pathway)
+- `summary/plan_level_enrollment_{2026,2027}_enrYYYY_MM[_approx].csv` — plan-level vision benefits **with enrollment** (carrier pathway)
 - `geo/rollup_national_*`, `geo/rollup_state_*`, `geo/rollup_county_*` — geographic roll-ups
 - `geo/county_master_ssa_fips.csv` — county code reference
 - `geo/vision_plan_county_{2026,2027}.parquet` — plan × county rows (county plan tables, plan service-area counts)
@@ -109,4 +122,4 @@ server-side authentication and must not ship granular data to public sessions (e
 public repo / serve them from an authenticated backend).
 
 ## Caveats
-2027 is an approximation (Nov 2026 enrollment via the CMS crosswalk). See the in-app *Methodology & caveats*.
+2027 is an approximation (Dec 2026 enrollment via the CMS crosswalk in the current snapshot; see the in-app Data as of block). See the in-app *Methodology & caveats*.
